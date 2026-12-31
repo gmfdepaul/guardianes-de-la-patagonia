@@ -1,0 +1,26 @@
+{
+  "name": "el-rosco",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/publish.mjs",
+    "start": "vite preview --open",
+    "test": "vitest run",
+    "e2e": "node test/e2e.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/saira": "^6.0.2",
+    "dseg": "^0.46.0",
+    "lucide-react": "^1.98.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  }
+}

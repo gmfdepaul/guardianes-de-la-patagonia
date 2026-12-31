@@ -1,0 +1,382 @@
+# nivel(1 fácil,2 intermedio,3 difícil)|categoría|E empieza / C contiene|respuesta|equivalentes separados por ;|definición
+@A
+2|CTV|E|Avatar||Película de James Cameron que transcurre en la luna Pandora
+1|TEC|E|Auriculares|auricular|Dispositivos que se ponen en los oídos para escuchar música sin molestar a los demás
+1|NAT|E|Abeja|abejas|Insecto que produce miel y vive en colmenas
+1|GAS|E|Asado|el asado|Comida típica argentina de carne cocinada lentamente a las brasas
+1|GEO|E|Amazonas|rio amazonas;amazona|Río más caudaloso del mundo, que desemboca en el Atlántico, en Brasil
+1|DEP|E|Ajedrez||Juego de tablero, reconocido como deporte, que se gana dando jaque mate
+2|ARG|E|Aconcagua|cerro aconcagua|Montaña más alta de América, ubicada en la provincia de Mendoza
+2|TEC|E|Algoritmo|algoritmos|Secuencia ordenada de pasos para resolver un problema, base de cualquier programa informático
+2|HIS|E|Atila|atila el huno|Rey de los hunos, conocido como «el azote de Dios»
+2|MUS|E|Acordeón|acordeon|Instrumento de fuelle, protagonista del chamamé
+3|HIS|E|Alejandría|alejandria|Ciudad egipcia que albergó la biblioteca más célebre de la Antigüedad
+3|LIT|E|Allende|isabel allende|Apellido de la autora chilena de «La casa de los espíritus»
+3|CIE|E|Argón|argon|Gas noble más abundante en la atmósfera terrestre
+3|CTV|E|Almodóvar|pedro almodovar|Apellido del director español de «Todo sobre mi madre» y «Hable con ella»
+@B
+2|TEC|E|Bluetooth|blutuf;blutu;blue tooth|Tecnología inalámbrica de corto alcance que conecta auriculares y parlantes al celular
+1|GEO|E|Brasil||País más grande de América del Sur
+1|NAT|E|Ballena|ballenas|Mamífero marino gigante que cada año visita la Península Valdés
+1|CTV|E|Batman||Superhéroe de Ciudad Gótica cuya identidad secreta es Bruno Díaz
+1|DEP|E|Básquet|basquet;basquetbol;baloncesto;basket;basketball|Deporte en el que se destacó Manu Ginóbili
+2|ARG|E|Belgrano|manuel belgrano|Apellido del creador de la bandera argentina
+2|MUS|E|Bandoneón|bandoneon|Instrumento de fuelle característico del tango
+2|LIT|E|Borges|jorge luis borges|Apellido del escritor argentino autor de «El Aleph» y «Ficciones»
+2|CIE|E|Botánica|botanica|Rama de la biología que estudia las plantas
+3|HIS|E|Bastilla|la bastilla|Fortaleza de París tomada por el pueblo el 14 de julio de 1789
+3|GEO|E|Bratislava||Capital de Eslovaquia
+3|MUS|E|Bizet|georges bizet|Apellido del compositor francés de la ópera «Carmen»
+3|TEC|E|Bit|bits|Unidad mínima de información digital, que puede valer cero o uno
+@C
+1|TEC|E|Computadora|computador;computadoras|Máquina electrónica que procesa datos y se maneja con teclado y mouse
+3|CTV|E|Campanella|juan jose campanella;campanela|Apellido del director argentino de «El secreto de sus ojos»
+1|NAT|E|Canguro|canguros|Marsupial australiano que se desplaza a saltos y lleva a su cría en una bolsa
+1|GAS|E|Chimichurri||Salsa argentina de perejil, ajo, orégano y vinagre que acompaña la carne asada
+1|CIE|E|Corazón|corazon|Órgano muscular que bombea la sangre por todo el cuerpo
+1|GEO|E|Chile||País sudamericano largo y angosto cuya capital es Santiago
+2|HIS|E|Cleopatra||Reina de Egipto vinculada con Julio César y Marco Antonio
+2|LIT|E|Cortázar|cortazar;julio cortazar|Apellido del escritor argentino autor de «Rayuela»
+2|CTV|E|Chaplin|charles chaplin|Apellido del actor y director de «Tiempos modernos» y «El gran dictador»
+2|MUS|E|Contrabajo|contrabajo|Instrumento de cuerda más grande y grave de la familia del violín
+3|ARG|E|Catamarca||Provincia argentina del noroeste cuya capital lleva el nombre de San Fernando del Valle
+3|CIE|E|Clorofila||Pigmento verde que permite a las plantas realizar la fotosíntesis
+3|CUL|E|Cónclave|conclave|Reunión de cardenales en la que se elige al nuevo papa
+3|DEP|E|Curling||Deporte olímpico de invierno en el que se deslizan piedras de granito y se barre el hielo
+@D
+3|CTV|E|Darín|darin;ricardo darin|Apellido del actor argentino que protagonizó «Nueve reinas» y «Relatos salvajes»
+1|NAT|E|Delfín|delfin;delfines|Mamífero marino muy inteligente que se comunica con silbidos y chasquidos
+1|CUL|E|Dado|dados|Cubo con puntos en sus caras que se arroja en los juegos de azar
+1|GAS|E|Dulce de leche|el dulce de leche|Crema marrón y azucarada, típicamente argentina, que rellena los alfajores
+1|CTV|E|Dumbo||Elefante de Disney que puede volar gracias a sus orejas enormes
+2|GEO|E|Danubio|rio danubio|Río europeo que atraviesa Viena, Budapest y Belgrado
+2|CIE|E|Darwin|charles darwin|Apellido del naturalista que formuló la teoría de la selección natural
+2|LIT|E|Drácula|dracula;conde dracula|Conde vampiro creado por el novelista irlandés Bram Stoker
+2|DEP|E|Decatlón|decatlon|Competencia de atletismo formada por diez pruebas
+3|HIS|E|Dinastía|dinastia|Serie de monarcas de una misma familia que se suceden en el trono
+3|GEO|E|Dublín|dublin|Capital de Irlanda
+3|LIT|E|Dostoievski|dostoyevski;fiodor dostoievski;dostoievsky|Apellido del autor ruso de «Crimen y castigo»
+2|TEC|E|Dron|drones|Aeronave no tripulada que se maneja a control remoto
+@E
+1|TEC|E|Emoji|emojis;emoyi|Dibujito digital que expresa emociones en los mensajes
+1|NAT|E|Elefante|elefantes|Animal terrestre más grande del mundo, con trompa y colmillos
+1|GAS|E|Empanada|empanadas|Masa rellena y cerrada con repulgue, horneada o frita, típica de Salta y Tucumán
+1|GEO|E|Egipto||País africano de los faraones y las pirámides de Guiza
+1|CUL|E|Espejo|espejos|Superficie pulida que refleja la imagen de quien se mira en ella
+2|CIE|E|Einstein|albert einstein;enstein|Apellido del físico que formuló la teoría de la relatividad
+2|DEP|E|Esgrima||Deporte de combate que se practica con florete, espada o sable
+2|CIE|E|Eclipse|eclipses|Ocultación de un astro por la interposición de otro
+2|GEO|E|Estocolmo||Capital de Suecia
+3|HIS|E|Esparta||Ciudad griega de famosos guerreros, rival de Atenas en la Guerra del Peloponeso
+3|LIT|E|Eneida|la eneida|Poema épico de Virgilio sobre los orígenes legendarios de Roma
+3|ARG|E|Escarapela|la escarapela|Distintivo patrio celeste y blanco que se lleva en el pecho
+3|CTV|E|Eastwood|clint eastwood;ist wood;istwood|Apellido del actor y director de «Los imperdonables» y «Million Dollar Baby»
+@F
+1|DEP|E|Fútbol|futbol|Deporte en el que Argentina ganó los mundiales de 1978, 1986 y 2022
+1|NAT|E|Flamenco|flamencos|Ave rosada de patas largas que suele descansar sobre una sola pata
+1|GEO|E|Francia||País europeo cuya capital es París
+1|GAS|E|Frutilla|frutillas|Fruta roja con semillas en la superficie, que en España llaman fresa
+2|HIS|E|Faraón|faraon;faraones|Título que recibían los reyes del Antiguo Egipto
+2|CIE|E|Fémur|femur|Hueso más largo del cuerpo humano, ubicado en el muslo
+2|LIT|E|Fierro|martin fierro|Apellido del gaucho Martín, protagonista del poema de José Hernández
+2|MUS|E|Flauta|flautas;flauta traversa|Instrumento de viento que en su versión dulce suele aprenderse en la escuela
+3|DEP|E|Fangio|juan manuel fangio|Apellido del piloto argentino que ganó cinco veces el campeonato mundial de Fórmula 1
+3|CTV|E|Fellini|federico fellini|Apellido del director italiano de «La dolce vita» y «Ocho y medio»
+3|CIE|E|Fleming|alexander fleming|Apellido del científico escocés que descubrió la penicilina
+3|GEO|E|Filipinas|las filipinas|País asiático formado por miles de islas, cuya capital es Manila
+@G
+2|CTV|E|Gladiador|gladiator|Película de Ridley Scott en la que Russell Crowe interpreta a Máximo
+1|NAT|E|Gato|gatos|Felino doméstico que maúlla y ronronea
+1|CUL|E|Guantes|guante|Prendas que se ponen en las manos para protegerlas del frío
+1|MUS|E|Guitarra|guitarras|Instrumento de seis cuerdas, infaltable en los fogones
+1|GEO|E|Grecia||País europeo cuya capital es Atenas
+2|CIE|E|Gravedad|la gravedad|Fuerza que atrae los cuerpos hacia el centro de la Tierra
+2|DEP|E|Ginóbili|ginobili;manu ginobili|Apellido del basquetbolista bahiense que ganó cuatro anillos con los San Antonio Spurs
+2|ARG|E|Güemes|guemes;martin miguel de guemes|Apellido del caudillo salteño que lideró la Guerra Gaucha
+2|LIT|E|García Márquez|garcia marquez;gabriel garcia marquez;marquez|Apellidos del autor colombiano de «Cien años de soledad»
+3|HIS|E|Gutenberg|johannes gutenberg;gutemberg|Apellido del alemán que desarrolló la imprenta de tipos móviles en Europa
+3|ARG|E|Gardel|carlos gardel|Apellido del cantor de tangos conocido como «el Zorzal Criollo»
+3|CIE|E|Galileo|galileo galilei|Nombre del astrónomo italiano que descubrió cuatro grandes lunas de Júpiter
+3|TEC|E|Gigabyte|giga;gigas;gigabytes|Unidad de almacenamiento digital equivalente a mil megabytes
+@H
+1|GAS|E|Helado|helados|Postre frío que se sirve en cucurucho o vasito
+1|NAT|E|Hormiga|hormigas|Insecto muy trabajador que vive en colonias y forma largas filas
+1|CUL|E|Hospital|hospitales|Establecimiento donde se atiende e interna a los enfermos
+1|CTV|E|Homero|homero simpson;homer;homer simpson|Nombre del padre de familia de Los Simpson en la versión latinoamericana
+2|LIT|E|Hamlet||Príncipe de Dinamarca que protagoniza una tragedia de Shakespeare
+2|CIE|E|Hidrógeno|hidrogeno|Elemento químico más ligero y abundante del universo
+2|DEP|E|Hockey|hockey sobre cesped;joquey|Deporte que practican Las Leonas
+2|GEO|E|Hungría|hungria|País europeo cuya capital es Budapest
+3|HIS|E|Hiroshima|iroshima|Ciudad japonesa sobre la que se lanzó la primera bomba atómica en una guerra
+3|CTV|E|Hitchcock|alfred hitchcock;hitchkock|Apellido del director de «Psicosis» y «Los pájaros»
+3|TEC|E|Hardware|jarduer;hard ware|Conjunto de componentes físicos de una computadora
+3|ARG|E|Hornero||Ave nacional de la Argentina, que construye su nido con barro
+@I
+2|CTV|E|Indiana Jones|indiana;indiana yons|Arqueólogo del cine, con látigo y sombrero, interpretado por Harrison Ford
+2|TEC|E|Impresora|impresoras|Máquina que pasa al papel los documentos de la computadora
+1|GEO|E|Italia||País europeo con forma de bota
+1|CUL|E|Isla|islas|Porción de tierra rodeada de agua por todas partes
+1|TEC|E|Internet|la internet|Red mundial que conecta computadoras y permite navegar por páginas web
+1|NAT|E|Iguana|iguanas|Reptil verde de gran tamaño, con una cresta en el lomo, que vive en América tropical
+2|ARG|E|Iguazú|iguazu;cataratas del iguazu|Nombre de las cataratas ubicadas en la provincia de Misiones
+2|HIS|E|Incas|inca;los incas|Civilización andina que construyó Machu Picchu
+2|CIE|E|Imán|iman;imanes|Objeto que atrae el hierro
+2|LIT|E|Ilíada|iliada;la iliada|Poema épico atribuido a Homero sobre la guerra de Troya
+3|CIE|E|Insulina||Hormona producida por el páncreas que regula el azúcar en sangre
+3|HIS|E|Imprenta|la imprenta|Invento que permitió reproducir libros en serie en la Europa del siglo XV
+3|LIT|E|Ibsen|henrik ibsen;ipsen|Apellido del dramaturgo noruego autor de «Casa de muñecas»
+3|GEO|E|Islamabad|islam abad|Capital de Pakistán
+@J
+2|CTV|E|Joker|yoker;el joker|Película de 2019 con Joaquin Phoenix sobre el archienemigo de Batman
+3|TEC|E|JavaScript|java script;yavascript|Lenguaje de programación que da interactividad a las páginas web
+1|NAT|E|Jirafa|jirafas|Animal africano de cuello larguísimo
+1|GEO|E|Japón|japon|País asiático cuya capital es Tokio
+1|GAS|E|Jamón|jamon|Fiambre de cerdo que, junto con el queso, rellena el sándwich más clásico
+1|CUL|E|Jardinero|jardinera|Persona que tiene por oficio cuidar las plantas y el césped
+2|ARG|E|Jujuy||Provincia argentina donde se encuentra la Quebrada de Humahuaca
+2|CIE|E|Júpiter|jupiter|Planeta más grande del sistema solar
+2|DEP|E|Jabalina|lanzamiento de jabalina|Especie de lanza que se arroja en una prueba de atletismo
+2|MUS|E|Jazz|yas;yaz|Género musical nacido en Nueva Orleans que se caracteriza por la improvisación
+3|HIS|E|Jefferson|thomas jefferson;yeferson|Apellido del principal redactor de la Declaración de Independencia de los Estados Unidos
+3|LIT|E|Joyce|james joyce;yois;choice|Apellido del escritor irlandés autor de «Ulises»
+3|GEO|E|Jerusalén|jerusalen|Ciudad sagrada para judíos, cristianos y musulmanes
+3|NAT|E|Jacarandá|jacaranda;jacarandas|Árbol de flores violáceas que cada noviembre tiñe las calles de Buenos Aires
+@K
+1|NAT|E|Koala|koalas|Marsupial australiano que se alimenta de hojas de eucalipto
+1|GAS|E|Kiwi|kiwis|Fruta de cáscara marrón y pulpa verde
+1|DEP|E|Karate||Arte marcial japonés que se practica con quimono y cinturones de colores
+1|GAS|E|Ketchup|catsup;quechup|Salsa de tomate que suele ponerse a las hamburguesas y las papas fritas
+2|DEP|E|Kayak||Embarcación angosta de origen inuit que se impulsa con un remo de dos palas
+2|GEO|E|Kenia|kenya|País africano cuya capital es Nairobi
+2|CUL|E|Kiosco|quiosco;kiosko|Pequeño comercio donde se compran golosinas, cigarrillos o diarios
+2|CUL|E|Kimono|quimono|Vestimenta tradicional japonesa de mangas anchas que se sujeta con una faja
+3|LIT|E|Kafka|franz kafka|Apellido del autor checo de «La metamorfosis»
+3|HIS|E|Kremlin|el kremlin|Conjunto fortificado de Moscú, sede del gobierno ruso
+3|CIE|E|Kepler|johannes kepler;keppler|Apellido del astrónomo alemán que formuló tres leyes sobre el movimiento de los planetas
+3|CTV|E|Kubrick|stanley kubrick;cubrik|Apellido del director de «2001: Odisea del espacio» y «El resplandor»
+@L
+3|CTV|E|Lucas|george lucas|Apellido del creador de «La guerra de las galaxias»
+1|NAT|E|León|leon;leones|Felino de gran melena, llamado «el rey de la selva»
+1|CIE|E|Luna|la luna|Satélite natural de la Tierra
+1|GAS|E|Limón|limon;limones|Cítrico amarillo y muy ácido
+1|CUL|E|Lápiz|lapiz;lapices|Utensilio de madera y grafito que sirve para escribir y dibujar
+2|GEO|E|Londres||Ciudad en la que se encuentran el Big Ben y el Palacio de Buckingham
+2|ARG|E|La Pampa|pampa|Provincia argentina cuya capital es Santa Rosa
+2|LIT|E|Lorca|garcia lorca;federico garcia lorca|Segundo apellido de Federico García, autor de «Bodas de sangre»
+2|HIS|E|Lincoln|abraham lincoln|Apellido del presidente que abolió la esclavitud en los Estados Unidos
+3|CIE|E|Litio||Metal más liviano, muy usado en baterías y abundante en salares del norte argentino
+3|GEO|E|Liubliana|ljubljana|Capital de Eslovenia
+3|MUS|E|Liszt|franz liszt;list|Apellido del pianista húngaro que compuso las «Rapsodias húngaras»
+3|TEC|E|Linux||Sistema operativo libre cuyo símbolo es un pingüino
+@M
+1|GAS|E|Mate|el mate|Infusión argentina que se toma con bombilla
+1|DEP|E|Maradona|diego maradona;diego armando maradona|Apellido del futbolista que hizo el gol de «la mano de Dios»
+1|NAT|E|Mariposa|mariposas|Insecto de alas coloridas que antes fue oruga
+1|GEO|E|Madrid||Capital de España
+2|ARG|E|Mendoza||Provincia argentina famosa por el vino Malbec y la Fiesta de la Vendimia
+2|CTV|E|Mafalda||Niña de la historieta argentina que odia la sopa y ama a los Beatles
+2|MUS|E|Mozart|wolfgang amadeus mozart|Apellido del compositor austríaco de «La flauta mágica»
+2|CIE|E|Mercurio||Planeta más cercano al Sol
+3|HIS|E|Magallanes|fernando de magallanes|Apellido del navegante que inició la expedición de la primera vuelta al mundo
+3|LIT|E|Mistral|gabriela mistral|Apellido de la poeta chilena que ganó el Nobel de Literatura en 1945
+3|CIE|E|Mitocondria|mitocondrias|Orgánulo que produce la mayor parte de la energía de la célula
+3|GEO|E|Marruecos||País del norte de África cuya capital es Rabat
+@N
+2|TEC|E|Navegador|navegadores|Programa que permite visitar páginas web, como Chrome o Firefox
+1|GAS|E|Naranja|naranjas|Cítrico con el que se prepara un jugo clásico del desayuno
+1|DEP|E|Natación|natacion|Deporte que se practica en una pileta con estilos como crol, pecho y mariposa
+1|CUL|E|Navidad|la navidad|Fiesta cristiana que se celebra el 25 de diciembre
+1|CIE|E|Nube|nubes|Masa de gotitas de agua suspendida en el cielo
+2|HIS|E|Napoleón|napoleon;napoleon bonaparte|Nombre del emperador francés derrotado en Waterloo
+2|CTV|E|Nemo||Pez payaso perdido que su papá busca por todo el océano en una película animada
+2|LIT|E|Neruda|pablo neruda|Apellido del poeta chileno autor de «Veinte poemas de amor y una canción desesperada»
+2|ARG|E|Neuquén|neuquen|Provincia patagónica en la que se encuentra gran parte de Vaca Muerta
+3|CIE|E|Neptuno||Planeta más alejado del Sol
+3|CIE|E|Neutrón|neutron;neutrones|Partícula del núcleo atómico que no tiene carga eléctrica
+3|GEO|E|Nepal||País del Himalaya cuya capital es Katmandú
+3|HIS|E|Nefertiti||Reina egipcia, esposa de Akenatón, célebre por su busto conservado en Berlín
+@Ñ
+1|GAS|E|Ñoquis|ñoqui|Pasta de papa que en Argentina se come tradicionalmente el día 29
+1|NAT|E|Ñandú|ñandu;ñandues|Ave corredora sudamericana parecida al avestruz
+1|GEO|C|España||País europeo donde se encuentran Sevilla y Barcelona
+1|CUL|C|Año|años|Período de doce meses
+1|GEO|C|Montaña|montañas|Gran elevación natural del terreno
+2|NAT|C|Araña|arañas|Animal de ocho patas que teje telas para atrapar a sus presas
+2|GAS|C|Piña|piñas|Fruta tropical con una corona de hojas que en Argentina llaman ananá
+2|CUL|C|Otoño||Estación del año en la que caen las hojas de los árboles
+2|NAT|C|Cigüeña|cigueña;cigueñas|Ave de patas y pico largos que, según la leyenda, trae a los bebés
+3|CUL|E|Ñandutí|ñanduti|Encaje paraguayo muy fino cuyo nombre en guaraní significa «tela de araña»
+3|CTV|C|Buñuel|luis buñuel|Apellido del director aragonés de «Un perro andaluz» y «Viridiana»
+3|NAT|E|Ñu|ñus|Antílope africano que protagoniza grandes migraciones en el Serengueti
+3|GEO|C|Cataluña||Comunidad autónoma española cuya capital es Barcelona
+3|GAS|C|Viñedo|viñedos|Terreno plantado de vides
+@O
+2|CTV|E|Óscar|oscar;oscars;premio oscar|Nombre de la estatuilla dorada que premia lo mejor del cine en Hollywood
+1|NAT|E|Oso|osos|Animal grande y peludo que hiberna y es fanático de la miel
+1|CIE|E|Ojo|ojos|Órgano con el que vemos
+1|CUL|E|Ocho||Número de lados que tiene un octógono
+1|NAT|E|Oveja|ovejas|Animal de granja que nos da lana
+2|MUS|E|Orquesta|orquestas|Conjunto numeroso de músicos que tocan bajo la guía de un director
+2|DEP|E|Olimpiadas|olimpiada;juegos olimpicos|Nombre popular de los juegos deportivos mundiales que se celebran cada cuatro años
+2|CIE|E|Oxígeno|oxigeno|Gas indispensable para respirar cuyo símbolo es la O
+2|GEO|E|Oslo||Capital de Noruega
+3|LIT|E|Orwell|george orwell;orwel|Apellido del autor británico de «1984» y «Rebelión en la granja»
+3|GEO|E|Ottawa|otawa;otaua|Capital de Canadá
+3|ARG|E|Ocampo|victoria ocampo|Apellido de Victoria, la escritora argentina que fundó la revista «Sur»
+3|HIS|E|Otomano|imperio otomano;otomana|Nombre del imperio turco que tuvo su capital en Estambul hasta 1922
+@P
+1|CTV|E|Pinocho||Muñeco de madera al que le crece la nariz cuando miente
+1|NAT|E|Pingüino|pinguino;pinguinos|Ave que no vuela y que forma una gran colonia en Punta Tombo
+1|GAS|E|Pizza|pizzas;pitza|Comida italiana de masa redonda con salsa de tomate y muzzarella
+1|GEO|E|París|paris|Ciudad donde se encuentra la Torre Eiffel
+1|MUS|E|Piano|pianos|Instrumento de teclas blancas y negras
+2|HIS|E|Pirámide|piramide;piramides|Construcción monumental que servía de tumba a los faraones
+2|DEP|E|Pato|el pato|Deporte nacional argentino, que se juega a caballo
+2|LIT|E|Principito|el principito|Personaje de Saint-Exupéry que vive en un asteroide y cuida una rosa
+2|TEC|E|Píxel|pixel;pixeles|Punto más pequeño que forma una imagen digital
+3|MUS|E|Piazzolla|astor piazzolla;piazzola;piasola|Apellido del bandoneonista marplatense que compuso «Adiós Nonino»
+3|CIE|E|Penicilina|la penicilina|Primer antibiótico de uso masivo, obtenido a partir de un hongo
+3|HIS|E|Pompeya||Ciudad romana sepultada por la erupción del Vesubio en el año 79
+3|CTV|E|Polanski|roman polanski;polansky|Apellido del director de «El pianista» y «El bebé de Rosemary»
+@Q
+1|GAS|E|Queso|quesos|Alimento que se obtiene al cuajar la leche
+1|LIT|E|Quijote|don quijote;el quijote;don quijote de la mancha|Hidalgo de La Mancha que lucha contra molinos de viento
+1|CUL|E|Quince||Número que resulta de sumar diez más cinco
+1|CIE|E|Química|quimica|Ciencia que estudia la composición de la materia y sus transformaciones
+2|GEO|E|Quito||Capital de Ecuador
+2|ARG|E|Quino||Seudónimo de Joaquín Salvador Lavado, el creador de Mafalda
+2|MUS|E|Quena|quenas|Flauta de caña típica de la música andina
+2|ARG|E|Quilmes||Ciudad del sur del Gran Buenos Aires que comparte su nombre con una cerveza
+3|NAT|E|Quebracho|quebracho colorado|Árbol del Chaco de madera durísima, del que se extrae el tanino
+3|LIT|E|Quiroga|horacio quiroga|Apellido del escritor uruguayo autor de «Cuentos de la selva»
+3|HIS|E|Quechua|quichua|Lengua que hablaban los incas y que aún se habla en los Andes
+3|CIE|E|Quark|quarks;cuark;cuarc|Partícula elemental que forma los protones y los neutrones
+3|NAT|E|Quetzal|quetzales|Ave de larga cola verde que da nombre a la moneda de Guatemala
+@R
+1|NAT|E|Rana|ranas|Anfibio verde que salta y croa
+1|CUL|E|Reloj|relojes|Aparato que sirve para medir el tiempo
+1|GEO|E|Roma||Capital de Italia
+1|NAT|E|Ratón|raton;ratones|Pequeño roedor que es también el nombre del dispositivo para mover el cursor
+2|DEP|E|Rugby|ragbi|Deporte de pelota ovalada que juegan Los Pumas
+2|ARG|E|Rosario||Ciudad santafesina donde está el Monumento a la Bandera
+2|TEC|E|Robot|robots|Máquina programable capaz de realizar tareas de manera automática
+2|LIT|E|Romeo||Joven Montesco enamorado de Julieta
+3|MUS|E|Rossini|gioachino rossini;rosini|Apellido del compositor italiano de «El barbero de Sevilla»
+3|HIS|E|Renacimiento|el renacimiento|Movimiento cultural nacido en Italia al que pertenecieron Leonardo da Vinci y Miguel Ángel
+3|CIE|E|Radio||Elemento químico radiactivo descubierto por Marie y Pierre Curie, de símbolo Ra
+2|CTV|E|Rocky|rocky balboa|Boxeador de Filadelfia interpretado en el cine por Sylvester Stallone
+@S
+1|CTV|E|Simba||Hijo de Mufasa en «El rey león»
+2|TEC|E|Software|soft ware;softuer|Conjunto de programas de una computadora
+1|CIE|E|Sol|el sol|Estrella alrededor de la cual gira la Tierra
+1|NAT|E|Serpiente|serpientes|Reptil sin patas que se arrastra y puede ser venenoso
+1|GAS|E|Sal|la sal|Condimento blanco que se obtiene del mar
+1|CTV|E|Shrek|shrek;srek;chrek|Ogro verde del cine que vive en un pantano y es amigo de un burro
+2|HIS|E|San Martín|san martin;jose de san martin;general san martin|Apellido del general que cruzó los Andes y liberó Argentina, Chile y Perú
+2|MUS|E|Saxofón|saxofon;saxo;saxofono|Instrumento de viento inventado por el belga Adolphe Sax
+2|DEP|E|Sabatini|gabriela sabatini|Apellido de Gabriela, la tenista argentina que ganó el US Open de 1990
+2|GEO|E|Suiza||País alpino famoso por sus relojes, sus bancos y su chocolate
+3|LIT|E|Sábato|sabato;ernesto sabato|Apellido del escritor argentino autor de «El túnel»
+3|CIE|E|Sismógrafo|sismografo;sismografos|Instrumento que registra los terremotos
+3|GEO|E|Sofía|sofia|Capital de Bulgaria
+3|ARG|E|Sarmiento|domingo faustino sarmiento|Apellido del presidente argentino que escribió «Facundo»
+@T
+1|TEC|E|Teclado|teclados|Dispositivo con letras y números que se usa para escribir en la computadora
+3|CTV|E|Tarantino|quentin tarantino|Apellido del director de «Pulp Fiction» y «Kill Bill»
+1|MUS|E|Tango|tangos|Música y danza rioplatense que se baila abrazado
+1|NAT|E|Tortuga|tortugas|Reptil lento que lleva un caparazón a cuestas
+1|GAS|E|Tomate|tomates|Fruto rojo con el que se prepara la salsa para los fideos
+1|DEP|E|Tenis||Deporte de raqueta que practicó Juan Martín del Potro
+2|CTV|E|Titanic|el titanic|Transatlántico hundido en 1912 que inspiró una película con Leonardo DiCaprio
+2|ARG|E|Tucumán|tucuman|Provincia argentina donde se declaró la independencia en 1816
+2|CIE|E|Termómetro|termometro|Instrumento que mide la temperatura
+2|GEO|E|Turquía|turquia|País ubicado entre Europa y Asia cuya capital es Ankara
+3|LIT|E|Tolstói|tolstoi;leon tolstoi;tolstoy|Apellido del autor ruso de «Guerra y paz»
+3|HIS|E|Troya||Ciudad que los griegos conquistaron escondidos en un caballo de madera
+3|TEC|E|Turing|alan turing;turin|Apellido del matemático inglés que ayudó a descifrar la máquina Enigma
+3|CIE|E|Tibia|la tibia|Hueso de la pierna ubicado junto al peroné
+@U
+1|GAS|E|Uva|uvas|Fruta con la que se elabora el vino
+1|GEO|E|Uruguay||País vecino de Argentina cuya capital es Montevideo
+1|CIE|E|Uña|uñas|Lámina dura que recubre la punta de los dedos
+1|CUL|E|Universidad|universidades|Institución de estudios superiores que otorga títulos de grado
+2|CUL|E|Unicornio|unicornios|Caballo fantástico con un cuerno en la frente
+2|CIE|E|Urano||Séptimo planeta del sistema solar
+2|ARG|E|Ushuaia|usuaia|Capital de Tierra del Fuego, conocida como la ciudad del fin del mundo
+2|LIT|E|Ulises||Héroe griego que tarda diez años en volver a Ítaca
+3|HIS|E|Urquiza|justo jose de urquiza|Apellido del caudillo entrerriano que venció a Rosas en la batalla de Caseros
+3|CIE|E|Uranio||Elemento radiactivo de número atómico 92, usado como combustible nuclear
+3|LIT|E|Unamuno|miguel de unamuno|Apellido del escritor español autor de la novela «Niebla»
+3|GEO|E|Ucrania||País europeo cuya capital es Kiev
+@V
+1|TEC|E|Videollamada|videollamadas;video llamada|Comunicación a distancia en la que las personas se ven y se escuchan por la pantalla
+2|CTV|E|Vader|darth vader;beider;veider|Apellido de Darth, el villano de casco negro de «La guerra de las galaxias»
+1|NAT|E|Vaca|vacas|Animal de granja que nos da la leche
+1|CUL|E|Verano|el verano|Estación más calurosa del año
+1|MUS|E|Violín|violin;violines|Instrumento de cuatro cuerdas que se apoya en el hombro y se toca con arco
+1|GEO|E|Venezuela||País sudamericano cuya capital es Caracas
+2|DEP|E|Vóley|voley;voleibol;volley;volleyball|Deporte de seis jugadores por equipo que se juega con una red alta y sin que la pelota pique
+2|CIE|E|Venus||Segundo planeta del sistema solar, que lleva el nombre de la diosa romana del amor
+2|GEO|E|Venecia||Ciudad italiana famosa por sus canales y sus góndolas
+2|LIT|E|Verne|julio verne;jules verne;berne|Apellido del autor francés de «Veinte mil leguas de viaje submarino»
+3|MUS|E|Vivaldi|antonio vivaldi|Apellido del compositor veneciano de «Las cuatro estaciones»
+3|HIS|E|Vikingos|vikingo;los vikingos|Navegantes y guerreros escandinavos que llegaron a América siglos antes que Colón
+3|ARG|E|Vilas|guillermo vilas;villas|Apellido del tenista argentino que ganó Roland Garros en 1977
+3|TEC|E|Virus|virus informatico|Programa malicioso que infecta computadoras y se copia a sí mismo
+@W
+1|TEC|E|Wifi|wi fi;guaifai|Tecnología que permite conectarse a internet sin cables
+1|TEC|E|WhatsApp|whatsapp;wasap;guasap;whats app|Aplicación de mensajería cuyo ícono es un teléfono blanco sobre fondo verde
+1|GAS|C|Sándwich|sandwich;sanguche;sandwiches|Alimento formado por dos rebanadas de pan con un relleno
+1|GAS|E|Waffle|waffles;wafle;guafle|Masa dulce con cuadraditos marcados, típica de Bélgica
+2|GAS|E|Whisky|whiskey;guiski;güisqui|Bebida alcohólica típica de Escocia
+2|DEP|E|Waterpolo|water polo;guaterpolo|Deporte de pelota que se juega en una pileta entre dos equipos de siete
+2|GEO|E|Washington|washington dc|Capital de los Estados Unidos
+2|DEP|E|Wimbledon|wimbledon;wimbledom|Torneo de tenis sobre césped que se juega en Londres
+3|MUS|E|Wagner|richard wagner;vagner|Apellido del compositor alemán de «La cabalgata de las valquirias»
+3|LIT|E|Wilde|oscar wilde;wild|Apellido del autor irlandés de «El retrato de Dorian Gray»
+3|ARG|E|Walsh|maria elena walsh;rodolfo walsh;wolsh|Apellido de la autora de «Manuelita la tortuga»
+3|HIS|E|Waterloo|water loo;guaterlo|Batalla de 1815 en la que Napoleón fue derrotado definitivamente
+3|CTV|C|Hollywood|joliwud|Barrio de Los Ángeles que es sinónimo de la industria del cine
+@X
+2|TEC|E|Xbox|x box;equis box;exbox|Consola de videojuegos de Microsoft
+1|CUL|C|Taxi|taxis|Vehículo con chofer que en Buenos Aires es negro y amarillo
+1|DEP|C|Boxeo|box|Deporte de combate con guantes que se practica sobre un ring
+1|GEO|C|México|mexico;mejico|País de los mariachis, los tacos y los aztecas
+1|CUL|C|Examen|examenes|Prueba con la que se evalúan los conocimientos de un alumno
+2|MUS|E|Xilófono|xilofono;xilofon;silofon|Instrumento de percusión formado por láminas de madera que se golpean con baquetas
+2|CIE|C|Galaxia|galaxias|Enorme conjunto de estrellas, como la Vía Láctea
+2|CTV|C|Extraterrestre|extraterrestres|Ser de otro planeta, como E.T.
+2|CIE|C|Tóxico|toxico;toxica|Sinónimo de venenoso
+3|CUL|E|Xenofobia|xenofobia|Odio o rechazo hacia los extranjeros
+3|GEO|C|Luxemburgo||Pequeño país europeo situado entre Bélgica, Francia y Alemania
+3|HIS|C|Éxodo|exodo;exodo jujeño|Retirada masiva del pueblo jujeño conducida por Belgrano en 1812
+3|LIT|C|Oxímoron|oximoron|Figura literaria que une dos palabras opuestas, como «silencio ensordecedor»
+3|CIE|C|Tórax|torax|Parte del cuerpo situada entre el cuello y el abdomen
+@Y
+1|GAS|E|Yogur|yogurt;yogures|Alimento cremoso que se obtiene al fermentar la leche con bacterias
+1|GAS|E|Yema|yemas|Parte amarilla del huevo
+1|GAS|E|Yerba|yerba mate;la yerba|Producto que se pone en el mate
+1|NAT|E|Yegua|yeguas|Hembra del caballo
+2|DEP|E|Yoga|el yoga|Disciplina originaria de la India que combina posturas, respiración y meditación
+2|NAT|E|Yacaré|yacare;yacares|Reptil parecido al cocodrilo que habita los Esteros del Iberá
+2|CUL|E|Yate|yates|Embarcación de lujo
+2|CUL|E|Yeso|yesos|Material blanco con el que se inmoviliza un hueso fracturado
+3|ARG|E|Yrigoyen|hipolito yrigoyen;irigoyen;hipolito irigoyen|Apellido del primer presidente argentino elegido con la Ley Sáenz Peña
+3|MUS|E|Yupanqui|atahualpa yupanqui|Apellido artístico de Atahualpa, autor de «Los ejes de mi carreta»
+3|HIS|E|Yugoslavia||País europeo que se desintegró en los años noventa y cuya capital era Belgrado
+3|CIE|E|Yodo||Elemento químico de símbolo I, indispensable para la glándula tiroides
+@Z
+1|TEC|E|Zoom|sum;zum|Aplicación de videoconferencias que se popularizó durante la pandemia
+1|NAT|E|Zorro|zorros|Animal de cola tupida, primo del perro, famoso por su astucia
+1|GAS|E|Zanahoria|zanahorias|Hortaliza anaranjada que adoran los conejos
+1|CUL|E|Zapato|zapatos;zapatito;zapato de cristal;zapatito de cristal|Calzado que Cenicienta perdió al salir del baile
+1|NAT|E|Zapallo|zapallos|Hortaliza anaranjada con la que se hace una sopa clásica y que se ahueca en Halloween
+2|CUL|E|Zodíaco|zodiaco|Conjunto de doce signos que empieza con Aries y termina con Piscis
+2|MUS|E|Zamba|la zamba|Danza folclórica argentina que se baila con pañuelos
+2|CIE|E|Zoología|zoologia|Rama de la biología que estudia los animales
+2|HIS|E|Zeus||Dios supremo del Olimpo, señor del rayo
+3|GEO|E|Zagreb||Capital de Croacia
+3|HIS|E|Zapata|emiliano zapata|Apellido de Emiliano, líder campesino de la Revolución mexicana
+3|LIT|E|Zola|emile zola;emil zola;sola|Apellido del novelista francés autor de «Germinal» y de la carta «Yo acuso»
+3|CIE|E|Zinc|cinc|Metal de símbolo Zn, usado para galvanizar el acero
+3|ARG|E|Zonda|viento zonda|Viento cálido y seco que sopla en San Juan y Mendoza
